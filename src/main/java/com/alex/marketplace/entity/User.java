@@ -29,8 +29,8 @@ public class User {
     @Column(nullable = false)
     private UserRole role = UserRole.BUYER;
 
-    @Column(nullable = false, columnDefinition = "boolean default true")
-    private boolean active;
+    @Column(nullable = false)
+    private boolean active = true;
 
     @CreationTimestamp
     private LocalDateTime createdAt;
